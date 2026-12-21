@@ -8,9 +8,9 @@ As a graduate assistant in Islander Housing, I’ve built 30+ reports and dashbo
 
 | Project | Engineering focus |
 | --- | --- |
-| HousingOps | Role-based access and 131 evaluation scenarios for a housing assistant |
-| RehabTrack | On-device pose tracking and repetition counting for four exercises |
-| CIFAR-100 | A residual CNN that reached 73.99% test accuracy across 100 classes |
+| [HousingOps](https://github.com/yuvx22/housingops-platform) | Role-based access and 131 evaluation scenarios for a housing assistant |
+| [RehabTrack](https://github.com/yuvx22/rehabtrack-platform) | On-device pose tracking and repetition counting for four exercises |
+| [CIFAR-100](https://github.com/yuvx22/cifar100-residual-cnn) | A residual CNN that reached 73.99% test accuracy across 100 classes |
 
 I’m looking for a Summer 2027 internship in software engineering or data science.
 
